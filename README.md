@@ -86,6 +86,7 @@ data-dashboard-skill/
 ├── README.md
 ├── CHANGELOG.md
 ├── LICENSE
+├── NOTICE.md                       # 版权归属：提示词原文归原作者，其余 MIT
 └── references/
     ├── templates.md                # 11 条原文模板 + 模板 0（自建）+ 附录 A（旧版保留）
     ├── playbook.md                 # 执行手册（原模板没说清、本机怎么做的部分）
@@ -153,6 +154,7 @@ AI：（生成《销售看板规则.md》，含执行总则、触发指令表、
 - **提示词原文**：`references/templates.md` 中编号 1–11 及附录 A 旧版保留条目，整理自独立创作者 **数据阿德** 的公开信息图《AI 数据分析常用提示词》（2026-12 更新版，11 个场景），版权归原作者所有，此处仅作学习交流与结构化整理；如原作者有异议，会立刻调整或移除。
 - **本仓库原创部分**：SKILL.md 全部框架、`playbook.md`、`rules-md-template.md`、模板 0（自建）、README 等，以 MIT 协议开源。
 - 信息图原图不在本仓库内；如需查看请前往原作者发布渠道。
+- 详细版权归属见 [`NOTICE.md`](NOTICE.md)。
 
 ---
 
