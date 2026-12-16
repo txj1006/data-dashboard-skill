@@ -1,0 +1,20 @@
+# 备份 / 临时文件
+*.bak
+*.bak-*
+_tmp*/
+*.tmp
+~$*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
