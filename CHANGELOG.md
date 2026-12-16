@@ -16,7 +16,7 @@
   - `playbook.md`：新增 §8 数据地图执行要点；校验清单 8 → 10 项（新增「组件 ↔ 聚合表一致」「数据地图合规」）；§4 布局基线改 1200px 居中 + 窄屏降级；§6 重画数据链路（聚合前置 + build 薄壳）
   - `rules-md-template.md`：新增「执行总则」块；看板表增聚合表 / 数据地图登记行；build 脚本职责改薄壳；强制收尾表增数据地图行
   - `SKILL.md`：铁律新增第 10 条（聚合不进 build）、第 11 条（执行总则优先）、第 12 条（地图按断言验收）
-- **发布整理**：新增 README、LICENSE（MIT）、CHANGELOG、.gitignore；本地备份文件（`*.bak-*`）不随仓库发布
+- **发布整理**：新增 README、LICENSE（MIT 纯文本，便于 GitHub 识别）、NOTICE（版权归属说明）、CHANGELOG、.gitignore；本地备份文件（`*.bak-*`）不随仓库发布
 
 ## v1.1.0 — 2026-11-26
 
